@@ -1,0 +1,4847 @@
+[
+  {
+    "id": 1,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"appropriate\"",
+    "options": [
+      "fragile",
+      "awkward",
+      "suitable",
+      "illegal"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"appropriate\" is closest to \"suitable\"."
+  },
+  {
+    "id": 2,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"widespread\"",
+    "options": [
+      "silent",
+      "common",
+      "ancient",
+      "unique"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"widespread\" is closest to \"common\"."
+  },
+  {
+    "id": 3,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"anticipate\"",
+    "options": [
+      "repair",
+      "forget",
+      "divide",
+      "predict"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"anticipate\" is closest to \"predict\"."
+  },
+  {
+    "id": 4,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"anticipate\"",
+    "options": [
+      "predict",
+      "divide",
+      "forget",
+      "repair"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"anticipate\" is closest to \"predict\"."
+  },
+  {
+    "id": 5,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"widespread\"",
+    "options": [
+      "ancient",
+      "unique",
+      "silent",
+      "common"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"widespread\" is closest to \"common\"."
+  },
+  {
+    "id": 6,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"vital\"",
+    "options": [
+      "essential",
+      "rare",
+      "local",
+      "minor"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"vital\" is closest to \"essential\"."
+  },
+  {
+    "id": 7,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"maintain\"",
+    "options": [
+      "borrow",
+      "keep",
+      "guess",
+      "destroy"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"maintain\" is closest to \"keep\"."
+  },
+  {
+    "id": 8,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"avoid\"",
+    "options": [
+      "cause",
+      "prevent",
+      "permit",
+      "admire"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"avoid\" is closest to \"prevent\"."
+  },
+  {
+    "id": 9,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"appropriate\"",
+    "options": [
+      "fragile",
+      "suitable",
+      "illegal",
+      "awkward"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"appropriate\" is closest to \"suitable\"."
+  },
+  {
+    "id": 10,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"reinforce\"",
+    "options": [
+      "weaken",
+      "reject",
+      "erase",
+      "support"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"reinforce\" is closest to \"support\"."
+  },
+  {
+    "id": 11,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"decline\"",
+    "options": [
+      "increase",
+      "explain",
+      "refuse",
+      "build"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"decline\" is closest to \"refuse\"."
+  },
+  {
+    "id": 12,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"obvious\"",
+    "options": [
+      "formal",
+      "distant",
+      "clear",
+      "random"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"obvious\" is closest to \"clear\"."
+  },
+  {
+    "id": 13,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"challenging\"",
+    "options": [
+      "rude",
+      "difficult",
+      "cheap",
+      "simple"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"challenging\" is closest to \"difficult\"."
+  },
+  {
+    "id": 14,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"avoid\"",
+    "options": [
+      "admire",
+      "permit",
+      "prevent",
+      "cause"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"avoid\" is closest to \"prevent\"."
+  },
+  {
+    "id": 15,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"anticipate\"",
+    "options": [
+      "divide",
+      "repair",
+      "predict",
+      "forget"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"anticipate\" is closest to \"predict\"."
+  },
+  {
+    "id": 16,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"assist\"",
+    "options": [
+      "harm",
+      "argue",
+      "hide",
+      "help"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"assist\" is closest to \"help\"."
+  },
+  {
+    "id": 17,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"reinforce\"",
+    "options": [
+      "weaken",
+      "erase",
+      "support",
+      "reject"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"reinforce\" is closest to \"support\"."
+  },
+  {
+    "id": 18,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"vital\"",
+    "options": [
+      "essential",
+      "rare",
+      "local",
+      "minor"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"vital\" is closest to \"essential\"."
+  },
+  {
+    "id": 19,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"rapid\"",
+    "options": [
+      "fast",
+      "weak",
+      "dirty",
+      "late"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"rapid\" is closest to \"fast\"."
+  },
+  {
+    "id": 20,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"obvious\"",
+    "options": [
+      "clear",
+      "formal",
+      "random",
+      "distant"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"obvious\" is closest to \"clear\"."
+  },
+  {
+    "id": 21,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"enhance\"",
+    "options": [
+      "ignore",
+      "increase",
+      "reduce",
+      "delay"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"enhance\" is closest to \"increase\"."
+  },
+  {
+    "id": 22,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"assist\"",
+    "options": [
+      "argue",
+      "hide",
+      "help",
+      "harm"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"assist\" is closest to \"help\"."
+  },
+  {
+    "id": 23,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"vital\"",
+    "options": [
+      "minor",
+      "essential",
+      "rare",
+      "local"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"vital\" is closest to \"essential\"."
+  },
+  {
+    "id": 24,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"reinforce\"",
+    "options": [
+      "weaken",
+      "erase",
+      "support",
+      "reject"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"reinforce\" is closest to \"support\"."
+  },
+  {
+    "id": 25,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"avoid\"",
+    "options": [
+      "admire",
+      "cause",
+      "prevent",
+      "permit"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"avoid\" is closest to \"prevent\"."
+  },
+  {
+    "id": 26,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"assist\"",
+    "options": [
+      "harm",
+      "argue",
+      "hide",
+      "help"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"assist\" is closest to \"help\"."
+  },
+  {
+    "id": 27,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"significant\"",
+    "options": [
+      "narrow",
+      "important",
+      "silent",
+      "temporary"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"significant\" is closest to \"important\"."
+  },
+  {
+    "id": 28,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"vital\"",
+    "options": [
+      "local",
+      "minor",
+      "essential",
+      "rare"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"vital\" is closest to \"essential\"."
+  },
+  {
+    "id": 29,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"enhance\"",
+    "options": [
+      "reduce",
+      "delay",
+      "increase",
+      "ignore"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"enhance\" is closest to \"increase\"."
+  },
+  {
+    "id": 30,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"widespread\"",
+    "options": [
+      "unique",
+      "common",
+      "ancient",
+      "silent"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"widespread\" is closest to \"common\"."
+  },
+  {
+    "id": 31,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"vital\"",
+    "options": [
+      "rare",
+      "local",
+      "essential",
+      "minor"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"vital\" is closest to \"essential\"."
+  },
+  {
+    "id": 32,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"appropriate\"",
+    "options": [
+      "illegal",
+      "fragile",
+      "suitable",
+      "awkward"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"appropriate\" is closest to \"suitable\"."
+  },
+  {
+    "id": 33,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"assist\"",
+    "options": [
+      "help",
+      "argue",
+      "harm",
+      "hide"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"assist\" is closest to \"help\"."
+  },
+  {
+    "id": 34,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"reinforce\"",
+    "options": [
+      "weaken",
+      "reject",
+      "erase",
+      "support"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"reinforce\" is closest to \"support\"."
+  },
+  {
+    "id": 35,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"appropriate\"",
+    "options": [
+      "illegal",
+      "suitable",
+      "awkward",
+      "fragile"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"appropriate\" is closest to \"suitable\"."
+  },
+  {
+    "id": 36,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"maintain\"",
+    "options": [
+      "keep",
+      "guess",
+      "borrow",
+      "destroy"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"maintain\" is closest to \"keep\"."
+  },
+  {
+    "id": 37,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"appropriate\"",
+    "options": [
+      "awkward",
+      "illegal",
+      "fragile",
+      "suitable"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"appropriate\" is closest to \"suitable\"."
+  },
+  {
+    "id": 38,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"diminish\"",
+    "options": [
+      "expand",
+      "celebrate",
+      "reduce",
+      "repeat"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"diminish\" is closest to \"reduce\"."
+  },
+  {
+    "id": 39,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"widespread\"",
+    "options": [
+      "common",
+      "ancient",
+      "silent",
+      "unique"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"widespread\" is closest to \"common\"."
+  },
+  {
+    "id": 40,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"reluctant\"",
+    "options": [
+      "unwilling",
+      "certain",
+      "eager",
+      "relaxed"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"reluctant\" is closest to \"unwilling\"."
+  },
+  {
+    "id": 41,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"anticipate\"",
+    "options": [
+      "forget",
+      "repair",
+      "predict",
+      "divide"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"anticipate\" is closest to \"predict\"."
+  },
+  {
+    "id": 42,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"vital\"",
+    "options": [
+      "essential",
+      "rare",
+      "minor",
+      "local"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"vital\" is closest to \"essential\"."
+  },
+  {
+    "id": 43,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"decline\"",
+    "options": [
+      "increase",
+      "refuse",
+      "explain",
+      "build"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"decline\" is closest to \"refuse\"."
+  },
+  {
+    "id": 44,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"reluctant\"",
+    "options": [
+      "relaxed",
+      "certain",
+      "unwilling",
+      "eager"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"reluctant\" is closest to \"unwilling\"."
+  },
+  {
+    "id": 45,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"refine\"",
+    "options": [
+      "improve",
+      "postpone",
+      "hide",
+      "damage"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"refine\" is closest to \"improve\"."
+  },
+  {
+    "id": 46,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"appropriate\"",
+    "options": [
+      "awkward",
+      "fragile",
+      "illegal",
+      "suitable"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"appropriate\" is closest to \"suitable\"."
+  },
+  {
+    "id": 47,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"widespread\"",
+    "options": [
+      "common",
+      "ancient",
+      "silent",
+      "unique"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"widespread\" is closest to \"common\"."
+  },
+  {
+    "id": 48,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"diminish\"",
+    "options": [
+      "reduce",
+      "expand",
+      "repeat",
+      "celebrate"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"diminish\" is closest to \"reduce\"."
+  },
+  {
+    "id": 49,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"maintain\"",
+    "options": [
+      "destroy",
+      "keep",
+      "guess",
+      "borrow"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"maintain\" is closest to \"keep\"."
+  },
+  {
+    "id": 50,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"widespread\"",
+    "options": [
+      "common",
+      "silent",
+      "ancient",
+      "unique"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "\"widespread\" is closest to \"common\"."
+  },
+  {
+    "id": 51,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"avoid\"",
+    "options": [
+      "admire",
+      "cause",
+      "permit",
+      "prevent"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"avoid\" is closest to \"prevent\"."
+  },
+  {
+    "id": 52,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"avoid\"",
+    "options": [
+      "permit",
+      "admire",
+      "cause",
+      "prevent"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"avoid\" is closest to \"prevent\"."
+  },
+  {
+    "id": 53,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"diminish\"",
+    "options": [
+      "celebrate",
+      "reduce",
+      "repeat",
+      "expand"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"diminish\" is closest to \"reduce\"."
+  },
+  {
+    "id": 54,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"appropriate\"",
+    "options": [
+      "fragile",
+      "illegal",
+      "suitable",
+      "awkward"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "\"appropriate\" is closest to \"suitable\"."
+  },
+  {
+    "id": 55,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"rapid\"",
+    "options": [
+      "late",
+      "dirty",
+      "weak",
+      "fast"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"rapid\" is closest to \"fast\"."
+  },
+  {
+    "id": 56,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"rapid\"",
+    "options": [
+      "weak",
+      "dirty",
+      "late",
+      "fast"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"rapid\" is closest to \"fast\"."
+  },
+  {
+    "id": 57,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"appropriate\"",
+    "options": [
+      "illegal",
+      "suitable",
+      "awkward",
+      "fragile"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"appropriate\" is closest to \"suitable\"."
+  },
+  {
+    "id": 58,
+    "section": "Vocabulary",
+    "difficulty": 2,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"reliable\"",
+    "options": [
+      "angry",
+      "similar",
+      "careless",
+      "dependable"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"reliable\" is closest to \"dependable\"."
+  },
+  {
+    "id": 59,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"avoid\"",
+    "options": [
+      "admire",
+      "prevent",
+      "permit",
+      "cause"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "\"avoid\" is closest to \"prevent\"."
+  },
+  {
+    "id": 60,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "skillTag": "synonym",
+    "prompt": "Choose the closest meaning to: \"refine\"",
+    "options": [
+      "damage",
+      "hide",
+      "postpone",
+      "improve"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "\"refine\" is closest to \"improve\"."
+  },
+  {
+    "id": 61,
+    "section": "Grammar",
+    "difficulty": 2,
+    "skillTag": "grammar",
+    "prompt": "She bought ___ umbrella because it was raining.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Umbrella starts with a vowel sound → an."
+  },
+  {
+    "id": 62,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "The meeting was canceled ___ the storm.",
+    "options": [
+      "because",
+      "because of",
+      "although",
+      "unless"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Because of + noun."
+  },
+  {
+    "id": 63,
+    "section": "Grammar",
+    "difficulty": 4,
+    "skillTag": "grammar",
+    "prompt": "I prefer tea ___ coffee.",
+    "options": [
+      "to",
+      "than",
+      "with",
+      "from"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Prefer A to B."
+  },
+  {
+    "id": 64,
+    "section": "Grammar",
+    "difficulty": 2,
+    "skillTag": "grammar",
+    "prompt": "I prefer tea ___ coffee.",
+    "options": [
+      "to",
+      "than",
+      "with",
+      "from"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Prefer A to B."
+  },
+  {
+    "id": 65,
+    "section": "Grammar",
+    "difficulty": 2,
+    "skillTag": "grammar",
+    "prompt": "I prefer tea ___ coffee.",
+    "options": [
+      "to",
+      "than",
+      "with",
+      "from"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Prefer A to B."
+  },
+  {
+    "id": 66,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "She bought ___ umbrella because it was raining.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Umbrella starts with a vowel sound → an."
+  },
+  {
+    "id": 67,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "I prefer tea ___ coffee.",
+    "options": [
+      "to",
+      "than",
+      "with",
+      "from"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Prefer A to B."
+  },
+  {
+    "id": 68,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "She bought ___ umbrella because it was raining.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Umbrella starts with a vowel sound → an."
+  },
+  {
+    "id": 69,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "She is responsible ___ the final report.",
+    "options": [
+      "to",
+      "for",
+      "with",
+      "at"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Responsible for + noun."
+  },
+  {
+    "id": 70,
+    "section": "Grammar",
+    "difficulty": 2,
+    "skillTag": "grammar",
+    "prompt": "By this time tomorrow, we ___ the project.",
+    "options": [
+      "finish",
+      "will finish",
+      "will have finished",
+      "finished"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Future perfect for completion before a future time."
+  },
+  {
+    "id": 71,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "This is the first time I ___ such a place.",
+    "options": [
+      "visit",
+      "visited",
+      "have visited",
+      "had visited"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "First time + present perfect."
+  },
+  {
+    "id": 72,
+    "section": "Grammar",
+    "difficulty": 2,
+    "skillTag": "grammar",
+    "prompt": "You ___ wear a seatbelt. It's the law.",
+    "options": [
+      "might",
+      "must",
+      "could",
+      "may"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Must = obligation."
+  },
+  {
+    "id": 73,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "Hardly had he arrived ___ it started to rain.",
+    "options": [
+      "than",
+      "when",
+      "while",
+      "so"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Hardly...when."
+  },
+  {
+    "id": 74,
+    "section": "Grammar",
+    "difficulty": 2,
+    "skillTag": "grammar",
+    "prompt": "I prefer tea ___ coffee.",
+    "options": [
+      "to",
+      "than",
+      "with",
+      "from"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Prefer A to B."
+  },
+  {
+    "id": 75,
+    "section": "Grammar",
+    "difficulty": 4,
+    "skillTag": "grammar",
+    "prompt": "Neither the teacher nor the students ___ late.",
+    "options": [
+      "was",
+      "were",
+      "is",
+      "be"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Verb agrees with the nearest subject (students → were)."
+  },
+  {
+    "id": 76,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "The results were ___ than expected.",
+    "options": [
+      "good",
+      "better",
+      "best",
+      "well"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Comparative: better."
+  },
+  {
+    "id": 77,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "Hardly had he arrived ___ it started to rain.",
+    "options": [
+      "than",
+      "when",
+      "while",
+      "so"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Hardly...when."
+  },
+  {
+    "id": 78,
+    "section": "Grammar",
+    "difficulty": 2,
+    "skillTag": "grammar",
+    "prompt": "She is responsible ___ the final report.",
+    "options": [
+      "to",
+      "for",
+      "with",
+      "at"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Responsible for + noun."
+  },
+  {
+    "id": 79,
+    "section": "Grammar",
+    "difficulty": 4,
+    "skillTag": "grammar",
+    "prompt": "Hardly had he arrived ___ it started to rain.",
+    "options": [
+      "than",
+      "when",
+      "while",
+      "so"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Hardly...when."
+  },
+  {
+    "id": 80,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "You ___ wear a seatbelt. It's the law.",
+    "options": [
+      "might",
+      "must",
+      "could",
+      "may"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Must = obligation."
+  },
+  {
+    "id": 81,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "If I ___ enough time, I will help you.",
+    "options": [
+      "have",
+      "had",
+      "having",
+      "has"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "First conditional: If + present, will + base."
+  },
+  {
+    "id": 82,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "You ___ wear a seatbelt. It's the law.",
+    "options": [
+      "might",
+      "must",
+      "could",
+      "may"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Must = obligation."
+  },
+  {
+    "id": 83,
+    "section": "Grammar",
+    "difficulty": 4,
+    "skillTag": "grammar",
+    "prompt": "The results were ___ than expected.",
+    "options": [
+      "good",
+      "better",
+      "best",
+      "well"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Comparative: better."
+  },
+  {
+    "id": 84,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "She is responsible ___ the final report.",
+    "options": [
+      "to",
+      "for",
+      "with",
+      "at"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Responsible for + noun."
+  },
+  {
+    "id": 85,
+    "section": "Grammar",
+    "difficulty": 4,
+    "skillTag": "grammar",
+    "prompt": "If I ___ enough time, I will help you.",
+    "options": [
+      "have",
+      "had",
+      "having",
+      "has"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "First conditional: If + present, will + base."
+  },
+  {
+    "id": 86,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "The book ___ I borrowed is excellent.",
+    "options": [
+      "who",
+      "which",
+      "where",
+      "when"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "For things, use which/that."
+  },
+  {
+    "id": 87,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "Hardly had he arrived ___ it started to rain.",
+    "options": [
+      "than",
+      "when",
+      "while",
+      "so"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Hardly...when."
+  },
+  {
+    "id": 88,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "How ___ information do you need?",
+    "options": [
+      "many",
+      "much",
+      "few",
+      "several"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Information is uncountable → much."
+  },
+  {
+    "id": 89,
+    "section": "Grammar",
+    "difficulty": 2,
+    "skillTag": "grammar",
+    "prompt": "She bought ___ umbrella because it was raining.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Umbrella starts with a vowel sound → an."
+  },
+  {
+    "id": 90,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "This is the first time I ___ such a place.",
+    "options": [
+      "visit",
+      "visited",
+      "have visited",
+      "had visited"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "First time + present perfect."
+  },
+  {
+    "id": 91,
+    "section": "Grammar",
+    "difficulty": 4,
+    "skillTag": "grammar",
+    "prompt": "By this time tomorrow, we ___ the project.",
+    "options": [
+      "finish",
+      "will finish",
+      "will have finished",
+      "finished"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Future perfect for completion before a future time."
+  },
+  {
+    "id": 92,
+    "section": "Grammar",
+    "difficulty": 2,
+    "skillTag": "grammar",
+    "prompt": "She is responsible ___ the final report.",
+    "options": [
+      "to",
+      "for",
+      "with",
+      "at"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Responsible for + noun."
+  },
+  {
+    "id": 93,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "How ___ information do you need?",
+    "options": [
+      "many",
+      "much",
+      "few",
+      "several"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Information is uncountable → much."
+  },
+  {
+    "id": 94,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "She bought ___ umbrella because it was raining.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Umbrella starts with a vowel sound → an."
+  },
+  {
+    "id": 95,
+    "section": "Grammar",
+    "difficulty": 4,
+    "skillTag": "grammar",
+    "prompt": "The meeting was canceled ___ the storm.",
+    "options": [
+      "because",
+      "because of",
+      "although",
+      "unless"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Because of + noun."
+  },
+  {
+    "id": 96,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "The results were ___ than expected.",
+    "options": [
+      "good",
+      "better",
+      "best",
+      "well"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Comparative: better."
+  },
+  {
+    "id": 97,
+    "section": "Grammar",
+    "difficulty": 4,
+    "skillTag": "grammar",
+    "prompt": "The book ___ I borrowed is excellent.",
+    "options": [
+      "who",
+      "which",
+      "where",
+      "when"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "For things, use which/that."
+  },
+  {
+    "id": 98,
+    "section": "Grammar",
+    "difficulty": 4,
+    "skillTag": "grammar",
+    "prompt": "She bought ___ umbrella because it was raining.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Umbrella starts with a vowel sound → an."
+  },
+  {
+    "id": 99,
+    "section": "Grammar",
+    "difficulty": 4,
+    "skillTag": "grammar",
+    "prompt": "Hardly had he arrived ___ it started to rain.",
+    "options": [
+      "than",
+      "when",
+      "while",
+      "so"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Hardly...when."
+  },
+  {
+    "id": 100,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "The book ___ I borrowed is excellent.",
+    "options": [
+      "who",
+      "which",
+      "where",
+      "when"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "For things, use which/that."
+  },
+  {
+    "id": 101,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "The meeting was canceled ___ the storm.",
+    "options": [
+      "because",
+      "because of",
+      "although",
+      "unless"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Because of + noun."
+  },
+  {
+    "id": 102,
+    "section": "Grammar",
+    "difficulty": 4,
+    "skillTag": "grammar",
+    "prompt": "This is the first time I ___ such a place.",
+    "options": [
+      "visit",
+      "visited",
+      "have visited",
+      "had visited"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "First time + present perfect."
+  },
+  {
+    "id": 103,
+    "section": "Grammar",
+    "difficulty": 4,
+    "skillTag": "grammar",
+    "prompt": "The book ___ I borrowed is excellent.",
+    "options": [
+      "who",
+      "which",
+      "where",
+      "when"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "For things, use which/that."
+  },
+  {
+    "id": 104,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "The results were ___ than expected.",
+    "options": [
+      "good",
+      "better",
+      "best",
+      "well"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Comparative: better."
+  },
+  {
+    "id": 105,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "I prefer tea ___ coffee.",
+    "options": [
+      "to",
+      "than",
+      "with",
+      "from"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Prefer A to B."
+  },
+  {
+    "id": 106,
+    "section": "Grammar",
+    "difficulty": 2,
+    "skillTag": "grammar",
+    "prompt": "The meeting was canceled ___ the storm.",
+    "options": [
+      "because",
+      "because of",
+      "although",
+      "unless"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Because of + noun."
+  },
+  {
+    "id": 107,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "This is the first time I ___ such a place.",
+    "options": [
+      "visit",
+      "visited",
+      "have visited",
+      "had visited"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "First time + present perfect."
+  },
+  {
+    "id": 108,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "You ___ wear a seatbelt. It's the law.",
+    "options": [
+      "might",
+      "must",
+      "could",
+      "may"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Must = obligation."
+  },
+  {
+    "id": 109,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "Hardly had he arrived ___ it started to rain.",
+    "options": [
+      "than",
+      "when",
+      "while",
+      "so"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Hardly...when."
+  },
+  {
+    "id": 110,
+    "section": "Grammar",
+    "difficulty": 3,
+    "skillTag": "grammar",
+    "prompt": "The student, along with his friends, ___ joining the club.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "be"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Along with... does not change singular subject → is."
+  },
+  {
+    "id": 111,
+    "section": "Reading",
+    "difficulty": 4,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The streets were wet, and people carried umbrellas as they hurried into shops.\"\nQuestion: What can we infer?",
+    "options": [
+      "It probably rained",
+      "It was snowing heavily",
+      "It was very hot",
+      "There was a parade"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Wet streets + umbrellas → rain is the best inference."
+  },
+  {
+    "id": 112,
+    "section": "Reading",
+    "difficulty": 2,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The streets were wet, and people carried umbrellas as they hurried into shops.\"\nQuestion: What can we infer?",
+    "options": [
+      "It probably rained",
+      "It was snowing heavily",
+      "It was very hot",
+      "There was a parade"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Wet streets + umbrellas → rain is the best inference."
+  },
+  {
+    "id": 113,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 114,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The streets were wet, and people carried umbrellas as they hurried into shops.\"\nQuestion: What can we infer?",
+    "options": [
+      "It probably rained",
+      "It was snowing heavily",
+      "It was very hot",
+      "There was a parade"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Wet streets + umbrellas → rain is the best inference."
+  },
+  {
+    "id": 115,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Many cities are planting trees to lower temperatures. Trees provide shade and release moisture, which can cool nearby streets.\"\nQuestion: What is the purpose of planting trees?",
+    "options": [
+      "To reduce heat in cities",
+      "To block all sunlight",
+      "To increase traffic",
+      "To remove buildings"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage explains cooling effects via shade and moisture."
+  },
+  {
+    "id": 116,
+    "section": "Reading",
+    "difficulty": 4,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 117,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The new library system reduced waiting times by automating checkouts and reminders. However, some users needed training to use the app.\"\nQuestion: Which statement is true?",
+    "options": [
+      "Waiting times decreased",
+      "All users disliked the app",
+      "Automation increased delays",
+      "Training was unnecessary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It explicitly says reduced waiting times; training was needed."
+  },
+  {
+    "id": 118,
+    "section": "Reading",
+    "difficulty": 4,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The new library system reduced waiting times by automating checkouts and reminders. However, some users needed training to use the app.\"\nQuestion: Which statement is true?",
+    "options": [
+      "Waiting times decreased",
+      "All users disliked the app",
+      "Automation increased delays",
+      "Training was unnecessary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It explicitly says reduced waiting times; training was needed."
+  },
+  {
+    "id": 119,
+    "section": "Reading",
+    "difficulty": 2,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The streets were wet, and people carried umbrellas as they hurried into shops.\"\nQuestion: What can we infer?",
+    "options": [
+      "It probably rained",
+      "It was snowing heavily",
+      "It was very hot",
+      "There was a parade"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Wet streets + umbrellas → rain is the best inference."
+  },
+  {
+    "id": 120,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Many cities are planting trees to lower temperatures. Trees provide shade and release moisture, which can cool nearby streets.\"\nQuestion: What is the purpose of planting trees?",
+    "options": [
+      "To reduce heat in cities",
+      "To block all sunlight",
+      "To increase traffic",
+      "To remove buildings"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage explains cooling effects via shade and moisture."
+  },
+  {
+    "id": 121,
+    "section": "Reading",
+    "difficulty": 2,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 122,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The new library system reduced waiting times by automating checkouts and reminders. However, some users needed training to use the app.\"\nQuestion: Which statement is true?",
+    "options": [
+      "Waiting times decreased",
+      "All users disliked the app",
+      "Automation increased delays",
+      "Training was unnecessary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It explicitly says reduced waiting times; training was needed."
+  },
+  {
+    "id": 123,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The streets were wet, and people carried umbrellas as they hurried into shops.\"\nQuestion: What can we infer?",
+    "options": [
+      "It probably rained",
+      "It was snowing heavily",
+      "It was very hot",
+      "There was a parade"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Wet streets + umbrellas → rain is the best inference."
+  },
+  {
+    "id": 124,
+    "section": "Reading",
+    "difficulty": 4,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Many cities are planting trees to lower temperatures. Trees provide shade and release moisture, which can cool nearby streets.\"\nQuestion: What is the purpose of planting trees?",
+    "options": [
+      "To reduce heat in cities",
+      "To block all sunlight",
+      "To increase traffic",
+      "To remove buildings"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage explains cooling effects via shade and moisture."
+  },
+  {
+    "id": 125,
+    "section": "Reading",
+    "difficulty": 2,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The new library system reduced waiting times by automating checkouts and reminders. However, some users needed training to use the app.\"\nQuestion: Which statement is true?",
+    "options": [
+      "Waiting times decreased",
+      "All users disliked the app",
+      "Automation increased delays",
+      "Training was unnecessary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It explicitly says reduced waiting times; training was needed."
+  },
+  {
+    "id": 126,
+    "section": "Reading",
+    "difficulty": 2,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 127,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The new library system reduced waiting times by automating checkouts and reminders. However, some users needed training to use the app.\"\nQuestion: Which statement is true?",
+    "options": [
+      "Waiting times decreased",
+      "All users disliked the app",
+      "Automation increased delays",
+      "Training was unnecessary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It explicitly says reduced waiting times; training was needed."
+  },
+  {
+    "id": 128,
+    "section": "Reading",
+    "difficulty": 4,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 129,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 130,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 131,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 132,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Many cities are planting trees to lower temperatures. Trees provide shade and release moisture, which can cool nearby streets.\"\nQuestion: What is the purpose of planting trees?",
+    "options": [
+      "To reduce heat in cities",
+      "To block all sunlight",
+      "To increase traffic",
+      "To remove buildings"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage explains cooling effects via shade and moisture."
+  },
+  {
+    "id": 133,
+    "section": "Reading",
+    "difficulty": 4,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The new library system reduced waiting times by automating checkouts and reminders. However, some users needed training to use the app.\"\nQuestion: Which statement is true?",
+    "options": [
+      "Waiting times decreased",
+      "All users disliked the app",
+      "Automation increased delays",
+      "Training was unnecessary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It explicitly says reduced waiting times; training was needed."
+  },
+  {
+    "id": 134,
+    "section": "Reading",
+    "difficulty": 4,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The new library system reduced waiting times by automating checkouts and reminders. However, some users needed training to use the app.\"\nQuestion: Which statement is true?",
+    "options": [
+      "Waiting times decreased",
+      "All users disliked the app",
+      "Automation increased delays",
+      "Training was unnecessary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It explicitly says reduced waiting times; training was needed."
+  },
+  {
+    "id": 135,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The new library system reduced waiting times by automating checkouts and reminders. However, some users needed training to use the app.\"\nQuestion: Which statement is true?",
+    "options": [
+      "Waiting times decreased",
+      "All users disliked the app",
+      "Automation increased delays",
+      "Training was unnecessary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It explicitly says reduced waiting times; training was needed."
+  },
+  {
+    "id": 136,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The new library system reduced waiting times by automating checkouts and reminders. However, some users needed training to use the app.\"\nQuestion: Which statement is true?",
+    "options": [
+      "Waiting times decreased",
+      "All users disliked the app",
+      "Automation increased delays",
+      "Training was unnecessary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It explicitly says reduced waiting times; training was needed."
+  },
+  {
+    "id": 137,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The new library system reduced waiting times by automating checkouts and reminders. However, some users needed training to use the app.\"\nQuestion: Which statement is true?",
+    "options": [
+      "Waiting times decreased",
+      "All users disliked the app",
+      "Automation increased delays",
+      "Training was unnecessary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It explicitly says reduced waiting times; training was needed."
+  },
+  {
+    "id": 138,
+    "section": "Reading",
+    "difficulty": 2,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Many cities are planting trees to lower temperatures. Trees provide shade and release moisture, which can cool nearby streets.\"\nQuestion: What is the purpose of planting trees?",
+    "options": [
+      "To reduce heat in cities",
+      "To block all sunlight",
+      "To increase traffic",
+      "To remove buildings"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage explains cooling effects via shade and moisture."
+  },
+  {
+    "id": 139,
+    "section": "Reading",
+    "difficulty": 2,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The new library system reduced waiting times by automating checkouts and reminders. However, some users needed training to use the app.\"\nQuestion: Which statement is true?",
+    "options": [
+      "Waiting times decreased",
+      "All users disliked the app",
+      "Automation increased delays",
+      "Training was unnecessary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It explicitly says reduced waiting times; training was needed."
+  },
+  {
+    "id": 140,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 141,
+    "section": "Reading",
+    "difficulty": 2,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 142,
+    "section": "Reading",
+    "difficulty": 4,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 143,
+    "section": "Reading",
+    "difficulty": 4,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The streets were wet, and people carried umbrellas as they hurried into shops.\"\nQuestion: What can we infer?",
+    "options": [
+      "It probably rained",
+      "It was snowing heavily",
+      "It was very hot",
+      "There was a parade"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Wet streets + umbrellas → rain is the best inference."
+  },
+  {
+    "id": 144,
+    "section": "Reading",
+    "difficulty": 4,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 145,
+    "section": "Reading",
+    "difficulty": 4,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 146,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The streets were wet, and people carried umbrellas as they hurried into shops.\"\nQuestion: What can we infer?",
+    "options": [
+      "It probably rained",
+      "It was snowing heavily",
+      "It was very hot",
+      "There was a parade"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Wet streets + umbrellas → rain is the best inference."
+  },
+  {
+    "id": 147,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Many cities are planting trees to lower temperatures. Trees provide shade and release moisture, which can cool nearby streets.\"\nQuestion: What is the purpose of planting trees?",
+    "options": [
+      "To reduce heat in cities",
+      "To block all sunlight",
+      "To increase traffic",
+      "To remove buildings"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage explains cooling effects via shade and moisture."
+  },
+  {
+    "id": 148,
+    "section": "Reading",
+    "difficulty": 2,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Many cities are planting trees to lower temperatures. Trees provide shade and release moisture, which can cool nearby streets.\"\nQuestion: What is the purpose of planting trees?",
+    "options": [
+      "To reduce heat in cities",
+      "To block all sunlight",
+      "To increase traffic",
+      "To remove buildings"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage explains cooling effects via shade and moisture."
+  },
+  {
+    "id": 149,
+    "section": "Reading",
+    "difficulty": 3,
+    "skillTag": "reading",
+    "prompt": "Passage: \"The new library system reduced waiting times by automating checkouts and reminders. However, some users needed training to use the app.\"\nQuestion: Which statement is true?",
+    "options": [
+      "Waiting times decreased",
+      "All users disliked the app",
+      "Automation increased delays",
+      "Training was unnecessary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It explicitly says reduced waiting times; training was needed."
+  },
+  {
+    "id": 150,
+    "section": "Reading",
+    "difficulty": 2,
+    "skillTag": "reading",
+    "prompt": "Passage: \"Regular exercise improves mood and sleep. It also supports heart health.\"\nQuestion: Main idea?",
+    "options": [
+      "Exercise has multiple health benefits",
+      "Sleep is unnecessary",
+      "Mood depends only on food",
+      "Heart health is unrelated"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "The passage lists several benefits → main idea is overall benefits."
+  },
+  {
+    "id": 151,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nIf I ____ enough time, I would join you.",
+    "options": [
+      "had",
+      "have",
+      "will have",
+      "has"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Second conditional uses past simple: If I had...",
+    "skillTag": "conditionals"
+  },
+  {
+    "id": 152,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nShe ____ to the gym every morning before work.",
+    "options": [
+      "go",
+      "goes",
+      "going",
+      "gone"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "With 'she' (third person singular), use 'goes'.",
+    "skillTag": "agreement"
+  },
+  {
+    "id": 153,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nNeither of the proposals ____ been approved yet.",
+    "options": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "'Neither' takes a singular verb: has been approved.",
+    "skillTag": "agreement"
+  },
+  {
+    "id": 154,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nI have lived in Riyadh ____ 2018.",
+    "options": [
+      "for",
+      "since",
+      "during",
+      "by"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Use 'since' with a specific starting point (2018).",
+    "skillTag": "prepositions"
+  },
+  {
+    "id": 155,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nThe report ____ by the committee tomorrow.",
+    "options": [
+      "reviews",
+      "is reviewed",
+      "will be reviewed",
+      "has reviewed"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Future passive: will be reviewed.",
+    "skillTag": "passive"
+  },
+  {
+    "id": 156,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nHe decided ____ early to avoid traffic.",
+    "options": [
+      "leave",
+      "leaving",
+      "to leave",
+      "left"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "After 'decide', use 'to + verb'.",
+    "skillTag": "infinitive"
+  },
+  {
+    "id": 157,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThis is ____ useful piece of advice.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "—"
+    ],
+    "correctIndex": 3,
+    "explanationShort": "'Advice' is uncountable, so no article: a piece of advice.",
+    "skillTag": "articles"
+  },
+  {
+    "id": 158,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nBy the time we arrived, the movie ____.",
+    "options": [
+      "started",
+      "has started",
+      "had started",
+      "will start"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Past perfect for an earlier past action: had started.",
+    "skillTag": "tenses"
+  },
+  {
+    "id": 159,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nI can't find my keys. I ____ them somewhere.",
+    "options": [
+      "must have left",
+      "must left",
+      "must leaving",
+      "must to leave"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Modal + have + past participle: must have left.",
+    "skillTag": "modals"
+  },
+  {
+    "id": 160,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nHardly ____ the meeting when the phone rang.",
+    "options": [
+      "we had started",
+      "had we started",
+      "we started",
+      "did we started"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Inversion after 'hardly': Hardly had we started...",
+    "skillTag": "inversion"
+  },
+  {
+    "id": 161,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThe teacher, along with the students, ____ excited about the trip.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "be"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "The main subject is 'teacher' (singular): is excited.",
+    "skillTag": "agreement"
+  },
+  {
+    "id": 162,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nIf she ____ earlier, she wouldn't have missed the bus.",
+    "options": [
+      "left",
+      "had left",
+      "would leave",
+      "has left"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Third conditional: If + had + past participle.",
+    "skillTag": "conditionals"
+  },
+  {
+    "id": 163,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nI look forward to ____ from you soon.",
+    "options": [
+      "hear",
+      "hearing",
+      "to hear",
+      "heard"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "After 'look forward to', use gerund (hearing).",
+    "skillTag": "gerunds"
+  },
+  {
+    "id": 164,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThis laptop is ____ than mine.",
+    "options": [
+      "more expensive",
+      "most expensive",
+      "expensive",
+      "the expensive"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Comparative form: more expensive.",
+    "skillTag": "comparatives"
+  },
+  {
+    "id": 165,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nHe speaks English as if he ____ a native speaker.",
+    "options": [
+      "is",
+      "were",
+      "has been",
+      "will be"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "After 'as if' for unreal situation: were.",
+    "skillTag": "subjunctive"
+  },
+  {
+    "id": 166,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nI will call you as soon as I ____ home.",
+    "options": [
+      "get",
+      "will get",
+      "got",
+      "getting"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "In time clauses, use present simple for future meaning: get.",
+    "skillTag": "tenses"
+  },
+  {
+    "id": 167,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nThe manager suggested that he ____ the email again.",
+    "options": [
+      "send",
+      "sends",
+      "sent",
+      "sending"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Subjunctive after 'suggest': base form 'send'.",
+    "skillTag": "subjunctive"
+  },
+  {
+    "id": 168,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThere isn't ____ sugar left.",
+    "options": [
+      "many",
+      "much",
+      "a few",
+      "several"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Use 'much' with uncountable nouns (sugar).",
+    "skillTag": "quantifiers"
+  },
+  {
+    "id": 169,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nShe is good ____ solving problems.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "for"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Collocation: good at.",
+    "skillTag": "prepositions"
+  },
+  {
+    "id": 170,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nNot only ____ late, but he also forgot his notes.",
+    "options": [
+      "he arrived",
+      "did he arrive",
+      "he did arrive",
+      "arrived he"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Inversion after 'Not only': did he arrive.",
+    "skillTag": "inversion"
+  },
+  {
+    "id": 171,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThe book ____ on the table belongs to my brother.",
+    "options": [
+      "lying",
+      "lays",
+      "lie",
+      "lain"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "'Lying' is the present participle describing the book.",
+    "skillTag": "participles"
+  },
+  {
+    "id": 172,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nI wish I ____ more time to study last week.",
+    "options": [
+      "have",
+      "had",
+      "had had",
+      "will have"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Wish about the past: wish + past perfect (had had).",
+    "skillTag": "wish"
+  },
+  {
+    "id": 173,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nShe has to submit the assignment, ____ she?",
+    "options": [
+      "doesn't",
+      "hasn't",
+      "does",
+      "has"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "With 'has to', use do/does for tag question: doesn't she?",
+    "skillTag": "tag_questions"
+  },
+  {
+    "id": 174,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nThe more you practice, the ____ you become.",
+    "options": [
+      "good",
+      "better",
+      "best",
+      "well"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Comparative structure: the more..., the better...",
+    "skillTag": "comparatives"
+  },
+  {
+    "id": 175,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nHe apologized ____ being late.",
+    "options": [
+      "for",
+      "about",
+      "to",
+      "with"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Collocation: apologize for + noun/gerund.",
+    "skillTag": "prepositions"
+  },
+  {
+    "id": 176,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nA number of students ____ absent today.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "be"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "'A number of' takes plural verb: are.",
+    "skillTag": "agreement"
+  },
+  {
+    "id": 177,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nThe number of students ____ increased this semester.",
+    "options": [
+      "have",
+      "are",
+      "has",
+      "were"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "'The number of' is singular: has increased.",
+    "skillTag": "agreement"
+  },
+  {
+    "id": 178,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nHe didn't see the sign because he ____ his phone.",
+    "options": [
+      "checks",
+      "was checking",
+      "has checked",
+      "check"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Past continuous for an action in progress: was checking.",
+    "skillTag": "tenses"
+  },
+  {
+    "id": 179,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nWe ____ dinner when the guests arrived.",
+    "options": [
+      "had",
+      "were having",
+      "have",
+      "have had"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Past continuous fits an interrupted action: were having.",
+    "skillTag": "tenses"
+  },
+  {
+    "id": 180,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nNo sooner ____ the door than it started to rain.",
+    "options": [
+      "we opened",
+      "did we open",
+      "had we opened",
+      "we had opened"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Inversion after 'No sooner': had we opened.",
+    "skillTag": "inversion"
+  },
+  {
+    "id": 181,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nYou ____ smoke here. It's prohibited.",
+    "options": [
+      "mustn't",
+      "don't have to",
+      "shouldn't",
+      "can't to"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Prohibition: mustn't.",
+    "skillTag": "modals"
+  },
+  {
+    "id": 182,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nHe ____ be at work; his car is not here.",
+    "options": [
+      "can't",
+      "must",
+      "should",
+      "may"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Strong deduction of impossibility: can't be.",
+    "skillTag": "modals"
+  },
+  {
+    "id": 183,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nI would rather you ____ me the truth.",
+    "options": [
+      "tell",
+      "tells",
+      "told",
+      "telling"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "After 'would rather', use past simple for unreal preference: told.",
+    "skillTag": "would_rather"
+  },
+  {
+    "id": 184,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nIt's high time we ____ serious about preparation.",
+    "options": [
+      "get",
+      "got",
+      "have got",
+      "will get"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "'It's high time' + past simple: got.",
+    "skillTag": "expressions"
+  },
+  {
+    "id": 185,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nIf it ____ tomorrow, we'll stay home.",
+    "options": [
+      "rains",
+      "will rain",
+      "rained",
+      "is raining"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "First conditional uses present simple in if-clause: rains.",
+    "skillTag": "conditionals"
+  },
+  {
+    "id": 186,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nHad I known about the delay, I ____ earlier.",
+    "options": [
+      "leave",
+      "would leave",
+      "would have left",
+      "had left"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Inversion for third conditional: Had I known..., I would have left.",
+    "skillTag": "conditionals"
+  },
+  {
+    "id": 187,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nI enjoy ____ documentaries in my free time.",
+    "options": [
+      "watch",
+      "watching",
+      "to watch",
+      "watched"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Enjoy is followed by gerund: watching.",
+    "skillTag": "gerunds"
+  },
+  {
+    "id": 188,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nShe stopped ____ because she was tired.",
+    "options": [
+      "run",
+      "running",
+      "to run",
+      "ran"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Stop + gerund = stop an activity: stopped running.",
+    "skillTag": "gerunds"
+  },
+  {
+    "id": 189,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nShe stopped ____ a rest, then continued studying.",
+    "options": [
+      "to take",
+      "taking",
+      "take",
+      "took"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Stop + to-infinitive = stop in order to do something: to take.",
+    "skillTag": "infinitive"
+  },
+  {
+    "id": 190,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThe meeting was cancelled ____ the bad weather.",
+    "options": [
+      "because",
+      "because of",
+      "although",
+      "despite"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "'Because of' is followed by a noun phrase: the bad weather.",
+    "skillTag": "linkers"
+  },
+  {
+    "id": 191,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\n____ his busy schedule, he always makes time to practice.",
+    "options": [
+      "Although",
+      "Because",
+      "Despite",
+      "Since"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "'Despite' + noun phrase: his busy schedule.",
+    "skillTag": "linkers"
+  },
+  {
+    "id": 192,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThis is the first time I ____ such a difficult test.",
+    "options": [
+      "take",
+      "took",
+      "have taken",
+      "had taken"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "'The first time' with present perfect: have taken.",
+    "skillTag": "tenses"
+  },
+  {
+    "id": 193,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nShe ____ for two hours when she finally finished.",
+    "options": [
+      "has been studying",
+      "had been studying",
+      "is studying",
+      "was studied"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Past perfect continuous for duration before past event: had been studying.",
+    "skillTag": "tenses"
+  },
+  {
+    "id": 194,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThe students were asked to hand ____ their phones.",
+    "options": [
+      "in",
+      "on",
+      "up",
+      "off"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Phrasal verb: hand in (submit/give).",
+    "skillTag": "phrasal"
+  },
+  {
+    "id": 195,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nHe managed to pass, ____ the difficulty.",
+    "options": [
+      "because",
+      "despite",
+      "so",
+      "since"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Use 'despite' to show contrast.",
+    "skillTag": "linkers"
+  },
+  {
+    "id": 196,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nThe questions were so challenging that many students ____ time.",
+    "options": [
+      "ran out of",
+      "ran away",
+      "ran into",
+      "ran over"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Expression: run out of time.",
+    "skillTag": "phrasal"
+  },
+  {
+    "id": 197,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThe teacher made us ____ the exercise again.",
+    "options": [
+      "do",
+      "to do",
+      "doing",
+      "done"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Make + object + base verb: do.",
+    "skillTag": "causative"
+  },
+  {
+    "id": 198,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nI had my laptop ____ yesterday.",
+    "options": [
+      "repair",
+      "repaired",
+      "repairs",
+      "repairing"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Causative: have something done (repaired).",
+    "skillTag": "causative"
+  },
+  {
+    "id": 199,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nHe is used to ____ early.",
+    "options": [
+      "wake up",
+      "waking up",
+      "to wake up",
+      "woke up"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Be used to + gerund: waking up.",
+    "skillTag": "used_to"
+  },
+  {
+    "id": 200,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nHe used to ____ late, but now he sleeps early.",
+    "options": [
+      "stay",
+      "staying",
+      "to stay",
+      "stayed"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Used to + base verb: stay.",
+    "skillTag": "used_to"
+  },
+  {
+    "id": 201,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nCould you tell me where the nearest bank ____?",
+    "options": [
+      "is",
+      "was",
+      "be",
+      "are"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Indirect question uses normal word order: where ... is.",
+    "skillTag": "indirect_questions"
+  },
+  {
+    "id": 202,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nI don't know what ____ next.",
+    "options": [
+      "to do",
+      "do",
+      "doing",
+      "did"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "After 'what', use to-infinitive: what to do.",
+    "skillTag": "infinitive"
+  },
+  {
+    "id": 203,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThis is the man ____ car was stolen.",
+    "options": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "'Whose' shows possession: whose car.",
+    "skillTag": "relative"
+  },
+  {
+    "id": 204,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThe company, ____ headquarters are in Jeddah, is expanding.",
+    "options": [
+      "that",
+      "which",
+      "whose",
+      "where"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Possession again: whose headquarters.",
+    "skillTag": "relative"
+  },
+  {
+    "id": 205,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nAll the information ____ in the report.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Information is uncountable singular: is.",
+    "skillTag": "agreement"
+  },
+  {
+    "id": 206,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThere are too ____ tasks to finish today.",
+    "options": [
+      "much",
+      "many",
+      "little",
+      "few"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Tasks are countable plural: many.",
+    "skillTag": "quantifiers"
+  },
+  {
+    "id": 207,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nWe have ____ time; let's start now.",
+    "options": [
+      "a few",
+      "a little",
+      "many",
+      "few"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Time is uncountable: a little time.",
+    "skillTag": "quantifiers"
+  },
+  {
+    "id": 208,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nShe spoke quietly so that nobody ____ hear her.",
+    "options": [
+      "can",
+      "could",
+      "will",
+      "must"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Past context + purpose: could.",
+    "skillTag": "modals"
+  },
+  {
+    "id": 209,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nHe has been working here ____ three years.",
+    "options": [
+      "since",
+      "for",
+      "by",
+      "during"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Use 'for' with a period: for three years.",
+    "skillTag": "prepositions"
+  },
+  {
+    "id": 210,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nIf you ____ harder, you would have passed.",
+    "options": [
+      "study",
+      "studied",
+      "had studied",
+      "have studied"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Third conditional: had studied.",
+    "skillTag": "conditionals"
+  },
+  {
+    "id": 211,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThe test was easier ____ I expected.",
+    "options": [
+      "than",
+      "then",
+      "that",
+      "as"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Comparison uses 'than'.",
+    "skillTag": "linkers"
+  },
+  {
+    "id": 212,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nHe is taller than ____.",
+    "options": [
+      "I",
+      "me",
+      "mine",
+      "my"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "In informal English, 'than me' is acceptable and common in tests.",
+    "skillTag": "pronouns"
+  },
+  {
+    "id": 213,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nThe teacher asked ____ the homework was ready.",
+    "options": [
+      "that",
+      "if",
+      "what",
+      "whether of"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Use 'if' to introduce yes/no indirect question.",
+    "skillTag": "indirect_questions"
+  },
+  {
+    "id": 214,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nShe bought ____ umbrella because it was raining.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "—"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Umbrella starts with a vowel sound: an umbrella.",
+    "skillTag": "articles"
+  },
+  {
+    "id": 215,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\n____ you finish, please submit your answers.",
+    "options": [
+      "Before",
+      "Unless",
+      "Once",
+      "Despite"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Once = when/after you finish.",
+    "skillTag": "linkers"
+  },
+  {
+    "id": 216,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nI will not go out ____ it stops raining.",
+    "options": [
+      "until",
+      "unless",
+      "despite",
+      "since"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Until indicates the time when something changes.",
+    "skillTag": "linkers"
+  },
+  {
+    "id": 217,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nHe was accused ____ cheating in the exam.",
+    "options": [
+      "of",
+      "for",
+      "about",
+      "to"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Accused of + gerund/noun.",
+    "skillTag": "prepositions"
+  },
+  {
+    "id": 218,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThe city is famous ____ its historical sites.",
+    "options": [
+      "for",
+      "of",
+      "about",
+      "with"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Famous for.",
+    "skillTag": "prepositions"
+  },
+  {
+    "id": 219,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThey are interested ____ joining the program.",
+    "options": [
+      "for",
+      "in",
+      "at",
+      "with"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Interested in.",
+    "skillTag": "prepositions"
+  },
+  {
+    "id": 220,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nHe insisted that she ____ the meeting.",
+    "options": [
+      "attends",
+      "attend",
+      "attended",
+      "attending"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Subjunctive after 'insist': attend.",
+    "skillTag": "subjunctive"
+  },
+  {
+    "id": 221,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nThe exam, ____ was difficult, helped me learn my weaknesses.",
+    "options": [
+      "who",
+      "which",
+      "what",
+      "where"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Use 'which' for things in non-defining clause.",
+    "skillTag": "relative"
+  },
+  {
+    "id": 222,
+    "section": "Grammar",
+    "difficulty": 4,
+    "prompt": "Choose the correct answer:\nLittle ____ about the changes before they happened.",
+    "options": [
+      "they knew",
+      "did they know",
+      "they did know",
+      "knew they"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Inversion after negative adverb 'little': did they know.",
+    "skillTag": "inversion"
+  },
+  {
+    "id": 223,
+    "section": "Grammar",
+    "difficulty": 3,
+    "prompt": "Choose the correct answer:\nHe is the one ____ always helps me.",
+    "options": [
+      "who",
+      "whom",
+      "which",
+      "whose"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Subject relative pronoun for person: who.",
+    "skillTag": "relative"
+  },
+  {
+    "id": 224,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best synonym for the word in bold:\nHe was **reluctant** to change his plan.",
+    "options": [
+      "eager",
+      "hesitant",
+      "certain",
+      "grateful"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Reluctant means unwilling or hesitant.",
+    "skillTag": "synonym"
+  },
+  {
+    "id": 225,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best meaning:\nThe instructions were **clear**, so everyone understood them.",
+    "options": [
+      "confusing",
+      "simple",
+      "obvious",
+      "detailed"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Clear means easy to understand; 'obvious' fits best here.",
+    "skillTag": "meaning"
+  },
+  {
+    "id": 226,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best word:\nHer explanation was so ____ that even beginners understood it.",
+    "options": [
+      "vague",
+      "complicated",
+      "straightforward",
+      "random"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Straightforward = simple and clear.",
+    "skillTag": "context"
+  },
+  {
+    "id": 227,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best word:\nHe finally ____ the problem after several attempts.",
+    "options": [
+      "solved",
+      "ignored",
+      "created",
+      "forgot"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Solved = found the answer.",
+    "skillTag": "context"
+  },
+  {
+    "id": 228,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best synonym:\nThe results were **remarkable**.",
+    "options": [
+      "ordinary",
+      "impressive",
+      "tiny",
+      "slow"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Remarkable means impressive.",
+    "skillTag": "synonym"
+  },
+  {
+    "id": 229,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best word:\nPlease ____ your seatbelt before the flight takes off.",
+    "options": [
+      "fasten",
+      "waste",
+      "borrow",
+      "release"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Fasten a seatbelt.",
+    "skillTag": "collocation"
+  },
+  {
+    "id": 230,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best word:\nShe is very ____ in mathematics.",
+    "options": [
+      "talented",
+      "tired",
+      "nervous",
+      "silent"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Talented in a subject.",
+    "skillTag": "context"
+  },
+  {
+    "id": 231,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best meaning:\nThe company decided to **expand** its services.",
+    "options": [
+      "reduce",
+      "increase",
+      "stop",
+      "repeat"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Expand = increase/ grow.",
+    "skillTag": "meaning"
+  },
+  {
+    "id": 232,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best word:\nHe took a deep breath to ____ down.",
+    "options": [
+      "calm",
+      "heat",
+      "push",
+      "fall"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Calm down.",
+    "skillTag": "phrasal"
+  },
+  {
+    "id": 233,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best word:\nThe meeting was ____ because the manager was sick.",
+    "options": [
+      "postponed",
+      "punished",
+      "printed",
+      "promoted"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Postponed = delayed to later time.",
+    "skillTag": "context"
+  },
+  {
+    "id": 234,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best synonym:\nThe new method is **efficient**.",
+    "options": [
+      "wasteful",
+      "effective",
+      "dangerous",
+      "careless"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Efficient = effective without waste.",
+    "skillTag": "synonym"
+  },
+  {
+    "id": 235,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best word:\nI was ____ to hear that you passed!",
+    "options": [
+      "shocked",
+      "delighted",
+      "annoyed",
+      "bored"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Delighted = very happy.",
+    "skillTag": "context"
+  },
+  {
+    "id": 236,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best word:\nHe has a strong ____ to learn new languages.",
+    "options": [
+      "desire",
+      "accident",
+      "silence",
+      "budget"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Desire to learn.",
+    "skillTag": "context"
+  },
+  {
+    "id": 237,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best meaning:\nThe plan is **optional**.",
+    "options": [
+      "required",
+      "available",
+      "not necessary",
+      "very expensive"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Optional = not necessary.",
+    "skillTag": "meaning"
+  },
+  {
+    "id": 238,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best synonym:\nShe spoke in a **brief** manner.",
+    "options": [
+      "long",
+      "short",
+      "angry",
+      "funny"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Brief = short.",
+    "skillTag": "synonym"
+  },
+  {
+    "id": 239,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best word:\nDon't ____ your time on easy questions.",
+    "options": [
+      "waste",
+      "save",
+      "build",
+      "carry"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Waste time.",
+    "skillTag": "collocation"
+  },
+  {
+    "id": 240,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best word:\nThe teacher gave us a ____ of the lesson.",
+    "options": [
+      "summary",
+      "shadow",
+      "signal",
+      "station"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Summary = brief overview.",
+    "skillTag": "context"
+  },
+  {
+    "id": 241,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best synonym:\nThe student was **confident** about the exam.",
+    "options": [
+      "sure",
+      "afraid",
+      "lazy",
+      "quiet"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Confident = sure.",
+    "skillTag": "synonym"
+  },
+  {
+    "id": 242,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best meaning:\nHe tried to **persuade** his friend.",
+    "options": [
+      "convince",
+      "avoid",
+      "replace",
+      "explain"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Persuade = convince.",
+    "skillTag": "meaning"
+  },
+  {
+    "id": 243,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best word:\nThe website provides ____ feedback after the test.",
+    "options": [
+      "instant",
+      "ancient",
+      "empty",
+      "distant"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Instant feedback = immediate.",
+    "skillTag": "collocation"
+  },
+  {
+    "id": 244,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best synonym:\nThis strategy is **essential** for saving time.",
+    "options": [
+      "unimportant",
+      "required",
+      "dangerous",
+      "temporary"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Essential = required/very important.",
+    "skillTag": "synonym"
+  },
+  {
+    "id": 245,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best word:\nHe was absent ____ illness.",
+    "options": [
+      "because",
+      "due to",
+      "so",
+      "although"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Due to + noun.",
+    "skillTag": "linking"
+  },
+  {
+    "id": 246,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best word:\nThe student ____ his mistakes and improved quickly.",
+    "options": [
+      "ignored",
+      "analyzed",
+      "repeated",
+      "invented"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Analyzed mistakes.",
+    "skillTag": "context"
+  },
+  {
+    "id": 247,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best meaning:\nThe solution is **practical**.",
+    "options": [
+      "useful in real life",
+      "impossible",
+      "very new",
+      "too expensive"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Practical = useful and realistic.",
+    "skillTag": "meaning"
+  },
+  {
+    "id": 248,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best synonym:\nHe was **overwhelmed** by the amount of work.",
+    "options": [
+      "excited",
+      "confused",
+      "stressed",
+      "relaxed"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Overwhelmed = very stressed/overloaded.",
+    "skillTag": "synonym"
+  },
+  {
+    "id": 249,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best word:\nShe ____ a mistake in the sentence.",
+    "options": [
+      "spotted",
+      "spoke",
+      "spent",
+      "spread"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Spot a mistake.",
+    "skillTag": "collocation"
+  },
+  {
+    "id": 250,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best word:\nThe lecture was ____ and kept everyone interested.",
+    "options": [
+      "dull",
+      "engaging",
+      "tiny",
+      "awful"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Engaging = interesting.",
+    "skillTag": "context"
+  },
+  {
+    "id": 251,
+    "section": "Vocabulary",
+    "difficulty": 3,
+    "prompt": "Choose the best meaning:\nHe is **responsible** for organizing the event.",
+    "options": [
+      "in charge of",
+      "angry about",
+      "late for",
+      "different from"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Responsible for = in charge of.",
+    "skillTag": "meaning"
+  },
+  {
+    "id": 252,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best synonym:\nThe evidence was **convincing**.",
+    "options": [
+      "weak",
+      "persuasive",
+      "hidden",
+      "rare"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Convincing = persuasive.",
+    "skillTag": "synonym"
+  },
+  {
+    "id": 253,
+    "section": "Vocabulary",
+    "difficulty": 4,
+    "prompt": "Choose the best word:\nHis progress was ____ after he followed a daily plan.",
+    "options": [
+      "slow",
+      "random",
+      "noticeable",
+      "uncertain"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Noticeable = clear and easy to see.",
+    "skillTag": "context"
+  },
+  {
+    "id": 254,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 1:\nMany students believe that studying longer always leads to higher scores. However, research on learning suggests that short, focused sessions are often more effective. When learners take brief breaks, their brains process information and store it more efficiently. In addition, practicing with timed questions helps students build speed and reduce anxiety on test day.\n\nQuestion:\nWhat is the main idea of the passage?",
+    "options": [
+      "Studying for many hours without breaks is the best method.",
+      "Short, focused study sessions and practice can improve learning.",
+      "Timed questions increase anxiety for most students.",
+      "Breaks should be avoided during exam preparation."
+    ],
+    "correctIndex": 1,
+    "explanationShort": "The passage emphasizes focused sessions, breaks, and timed practice.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 255,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 1:\nMany students believe that studying longer always leads to higher scores. However, research on learning suggests that short, focused sessions are often more effective. When learners take brief breaks, their brains process information and store it more efficiently. In addition, practicing with timed questions helps students build speed and reduce anxiety on test day.\n\nQuestion:\nAccording to the passage, brief breaks help learners by ____.",
+    "options": [
+      "making tests longer",
+      "processing and storing information",
+      "eliminating the need to practice",
+      "reducing the number of questions"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Breaks help the brain process and store information.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 256,
+    "section": "Reading",
+    "difficulty": 4,
+    "prompt": "Passage 1:\nMany students believe that studying longer always leads to higher scores. However, research on learning suggests that short, focused sessions are often more effective. When learners take brief breaks, their brains process information and store it more efficiently. In addition, practicing with timed questions helps students build speed and reduce anxiety on test day.\n\nQuestion:\nWhich of the following is implied about timed practice?",
+    "options": [
+      "It can help students become faster and calmer.",
+      "It is only useful for advanced students.",
+      "It replaces the need to review mistakes.",
+      "It is unrelated to exam anxiety."
+    ],
+    "correctIndex": 0,
+    "explanationShort": "Timed practice builds speed and reduces anxiety.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 257,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 2:\nPublic transportation can reduce traffic congestion in large cities. When more people use buses and trains, fewer cars occupy the roads, which can lower pollution levels. Yet, for public transport to be effective, it must be reliable, safe, and reasonably priced. Without these qualities, many commuters will continue to rely on private vehicles.\n\nQuestion:\nWhat is the passage mainly about?",
+    "options": [
+      "Why private cars are cheaper than buses",
+      "How public transportation can help cities if it meets certain conditions",
+      "Why trains are always safer than buses",
+      "How pollution is unrelated to traffic"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It explains benefits of public transport and requirements for success.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 258,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 2:\nPublic transportation can reduce traffic congestion in large cities. When more people use buses and trains, fewer cars occupy the roads, which can lower pollution levels. Yet, for public transport to be effective, it must be reliable, safe, and reasonably priced. Without these qualities, many commuters will continue to rely on private vehicles.\n\nQuestion:\nThe passage states that fewer cars on the road can ____.",
+    "options": [
+      "increase congestion",
+      "lower pollution levels",
+      "make buses unreliable",
+      "raise ticket prices"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Fewer cars can reduce pollution.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 259,
+    "section": "Reading",
+    "difficulty": 4,
+    "prompt": "Passage 2:\nPublic transportation can reduce traffic congestion in large cities. When more people use buses and trains, fewer cars occupy the roads, which can lower pollution levels. Yet, for public transport to be effective, it must be reliable, safe, and reasonably priced. Without these qualities, many commuters will continue to rely on private vehicles.\n\nQuestion:\nWhat can be inferred about commuters?",
+    "options": [
+      "They prefer public transport even when it is unsafe.",
+      "They will avoid public transport if it is not reliable or affordable.",
+      "They never use private vehicles.",
+      "They are responsible for setting ticket prices."
+    ],
+    "correctIndex": 1,
+    "explanationShort": "The passage implies commuters choose private cars if public transport lacks key qualities.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 260,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 3:\nIn the workplace, clear communication prevents misunderstandings and saves time. For example, when instructions are specific, employees can complete tasks more accurately. On the other hand, vague messages often lead to repeated questions and delays. Many companies now train staff to write concise emails and to confirm important details before starting a project.\n\nQuestion:\nWhat is the best title for this passage?",
+    "options": [
+      "The History of Email",
+      "Why Clear Communication Matters at Work",
+      "How to Avoid Projects",
+      "The Benefits of Vague Instructions"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "The passage focuses on the importance of clear communication.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 261,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 3:\nIn the workplace, clear communication prevents misunderstandings and saves time. For example, when instructions are specific, employees can complete tasks more accurately. On the other hand, vague messages often lead to repeated questions and delays. Many companies now train staff to write concise emails and to confirm important details before starting a project.\n\nQuestion:\nVague messages can result in ____.",
+    "options": [
+      "fewer delays",
+      "more repeated questions",
+      "immediate completion of tasks",
+      "higher salaries"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Vague messages lead to repeated questions and delays.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 262,
+    "section": "Reading",
+    "difficulty": 4,
+    "prompt": "Passage 3:\nIn the workplace, clear communication prevents misunderstandings and saves time. For example, when instructions are specific, employees can complete tasks more accurately. On the other hand, vague messages often lead to repeated questions and delays. Many companies now train staff to write concise emails and to confirm important details before starting a project.\n\nQuestion:\nThe passage suggests companies train staff to ____.",
+    "options": [
+      "ignore details",
+      "write longer emails",
+      "confirm important details",
+      "avoid communication"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "It mentions confirming details before starting a project.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 263,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 4:\nOnline learning has become popular because it offers flexibility. Students can review lessons at their own pace and choose study times that fit their schedules. However, online courses require self-discipline. Without a routine, learners may fall behind. Successful students often set weekly goals and track their progress to stay motivated.\n\nQuestion:\nThe passage suggests online learning is popular mainly because it ____.",
+    "options": [
+      "is always easier than classroom learning",
+      "allows students to study flexibly",
+      "does not require self-discipline",
+      "eliminates the need for goals"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Flexibility is stated as a main reason.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 264,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 4:\nOnline learning has become popular because it offers flexibility. Students can review lessons at their own pace and choose study times that fit their schedules. However, online courses require self-discipline. Without a routine, learners may fall behind. Successful students often set weekly goals and track their progress to stay motivated.\n\nQuestion:\nWhat is one challenge of online courses mentioned in the passage?",
+    "options": [
+      "They are too expensive",
+      "They require self-discipline",
+      "They have no lessons",
+      "They are only for advanced learners"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "The passage says online courses require self-discipline.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 265,
+    "section": "Reading",
+    "difficulty": 4,
+    "prompt": "Passage 4:\nOnline learning has become popular because it offers flexibility. Students can review lessons at their own pace and choose study times that fit their schedules. However, online courses require self-discipline. Without a routine, learners may fall behind. Successful students often set weekly goals and track their progress to stay motivated.\n\nQuestion:\nSuccessful students stay motivated by ____.",
+    "options": [
+      "avoiding routines",
+      "setting weekly goals and tracking progress",
+      "studying only at night",
+      "skipping difficult topics"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It mentions weekly goals and tracking progress.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 266,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 5:\nSome people believe that multitasking increases productivity. In reality, switching between tasks can reduce efficiency because the brain needs time to refocus. Completing one task before starting another often leads to better results. Therefore, many productivity experts recommend prioritizing tasks and turning off unnecessary notifications while working.\n\nQuestion:\nWhat does the passage mainly argue?",
+    "options": [
+      "Multitasking always saves time",
+      "Switching tasks can reduce efficiency",
+      "Notifications improve focus",
+      "Experts discourage prioritizing tasks"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It argues that multitasking reduces efficiency.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 267,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 5:\nSome people believe that multitasking increases productivity. In reality, switching between tasks can reduce efficiency because the brain needs time to refocus. Completing one task before starting another often leads to better results. Therefore, many productivity experts recommend prioritizing tasks and turning off unnecessary notifications while working.\n\nQuestion:\nAccording to the passage, the brain needs time to ____.",
+    "options": [
+      "increase multitasking skills",
+      "refocus after switching tasks",
+      "avoid completing tasks",
+      "create notifications"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It needs time to refocus.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 268,
+    "section": "Reading",
+    "difficulty": 4,
+    "prompt": "Passage 5:\nSome people believe that multitasking increases productivity. In reality, switching between tasks can reduce efficiency because the brain needs time to refocus. Completing one task before starting another often leads to better results. Therefore, many productivity experts recommend prioritizing tasks and turning off unnecessary notifications while working.\n\nQuestion:\nWhich recommendation is given by productivity experts?",
+    "options": [
+      "Do as many tasks at once as possible",
+      "Turn on more notifications",
+      "Prioritize tasks and reduce distractions",
+      "Avoid finishing tasks"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Prioritize and turn off unnecessary notifications.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 269,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 6:\nReading comprehension improves when learners actively engage with a text. One strategy is to predict the content based on the title and headings. Another is to underline key words and summarize each paragraph in one sentence. These habits help readers focus on the structure of the text and remember important details.\n\nQuestion:\nThe passage is mainly about ____.",
+    "options": [
+      "why reading is unnecessary",
+      "strategies to improve reading comprehension",
+      "how to write long summaries",
+      "the history of headings"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It lists strategies for better reading comprehension.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 270,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 6:\nReading comprehension improves when learners actively engage with a text. One strategy is to predict the content based on the title and headings. Another is to underline key words and summarize each paragraph in one sentence. These habits help readers focus on the structure of the text and remember important details.\n\nQuestion:\nOne strategy mentioned is to ____ based on the title and headings.",
+    "options": [
+      "ignore the text",
+      "predict the content",
+      "memorize every word",
+      "skip key words"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It explicitly says predict the content.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 271,
+    "section": "Reading",
+    "difficulty": 4,
+    "prompt": "Passage 6:\nReading comprehension improves when learners actively engage with a text. One strategy is to predict the content based on the title and headings. Another is to underline key words and summarize each paragraph in one sentence. These habits help readers focus on the structure of the text and remember important details.\n\nQuestion:\nSummarizing each paragraph helps readers ____.",
+    "options": [
+      "focus on structure and remember details",
+      "avoid reading the text",
+      "increase confusion",
+      "reduce vocabulary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It helps focus and remember.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 272,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 7:\nTechnology companies often release updates to improve performance and security. While updates can fix problems, they may also change how an application looks or works. Users who prefer stability sometimes delay updates, but doing so can expose their devices to security risks. A balanced approach is to install important security updates promptly and review major changes before updating.\n\nQuestion:\nWhat is the passage mainly discussing?",
+    "options": [
+      "Why all updates should be avoided",
+      "The benefits and risks of software updates",
+      "How to design applications",
+      "Why security is unimportant"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It discusses both positive and negative aspects of updates.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 273,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 7:\nTechnology companies often release updates to improve performance and security. While updates can fix problems, they may also change how an application looks or works. Users who prefer stability sometimes delay updates, but doing so can expose their devices to security risks. A balanced approach is to install important security updates promptly and review major changes before updating.\n\nQuestion:\nDelaying updates can ____.",
+    "options": [
+      "reduce security risks",
+      "expose devices to security risks",
+      "guarantee better performance",
+      "make applications disappear"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It says delaying can expose devices to risks.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 274,
+    "section": "Reading",
+    "difficulty": 4,
+    "prompt": "Passage 7:\nTechnology companies often release updates to improve performance and security. While updates can fix problems, they may also change how an application looks or works. Users who prefer stability sometimes delay updates, but doing so can expose their devices to security risks. A balanced approach is to install important security updates promptly and review major changes before updating.\n\nQuestion:\nThe passage recommends installing ____ promptly.",
+    "options": [
+      "only visual updates",
+      "important security updates",
+      "no updates at all",
+      "updates without reviewing changes"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It recommends important security updates promptly.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 275,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 8:\nMany people set goals at the beginning of the year, but few maintain them. One reason is that goals can be too vague, such as 'get better at English.' Specific goals, like 'learn 20 new words each week,' are easier to track. When progress is measurable, motivation increases and habits become more consistent.\n\nQuestion:\nWhat is the best main idea of the passage?",
+    "options": [
+      "Vague goals are easier to achieve than specific ones.",
+      "Specific, measurable goals can improve motivation and consistency.",
+      "Learning words is the only way to learn English.",
+      "People should avoid setting goals."
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Specific goals are easier to track and maintain.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 276,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 8:\nMany people set goals at the beginning of the year, but few maintain them. One reason is that goals can be too vague, such as 'get better at English.' Specific goals, like 'learn 20 new words each week,' are easier to track. When progress is measurable, motivation increases and habits become more consistent.\n\nQuestion:\nThe passage gives an example of a specific goal as ____.",
+    "options": [
+      "get better at English",
+      "learn 20 new words each week",
+      "study whenever possible",
+      "avoid tracking progress"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It explicitly provides that example.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 277,
+    "section": "Reading",
+    "difficulty": 4,
+    "prompt": "Passage 8:\nMany people set goals at the beginning of the year, but few maintain them. One reason is that goals can be too vague, such as 'get better at English.' Specific goals, like 'learn 20 new words each week,' are easier to track. When progress is measurable, motivation increases and habits become more consistent.\n\nQuestion:\nAccording to the passage, measurable progress can lead to ____.",
+    "options": [
+      "less motivation",
+      "more consistent habits",
+      "more vague goals",
+      "no change in behavior"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It says motivation increases and habits become consistent.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 278,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 9:\nIn many exams, time management is as important as knowledge. Students who spend too long on a single difficult question may lose points on easier ones later. A common strategy is to answer easy questions first, mark difficult ones, and return to them at the end. This approach maximizes the number of questions attempted within the time limit.\n\nQuestion:\nWhat is the passage mainly about?",
+    "options": [
+      "How to write difficult questions",
+      "A time-management strategy for exams",
+      "Why exams should have no time limit",
+      "How to avoid answering easy questions"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It explains a strategy for managing exam time.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 279,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 9:\nIn many exams, time management is as important as knowledge. Students who spend too long on a single difficult question may lose points on easier ones later. A common strategy is to answer easy questions first, mark difficult ones, and return to them at the end. This approach maximizes the number of questions attempted within the time limit.\n\nQuestion:\nSpending too long on one difficult question may ____.",
+    "options": [
+      "increase the total number of questions",
+      "cause students to miss easier questions later",
+      "make the exam shorter",
+      "guarantee a higher score"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It may lead to missing easier questions.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 280,
+    "section": "Reading",
+    "difficulty": 4,
+    "prompt": "Passage 9:\nIn many exams, time management is as important as knowledge. Students who spend too long on a single difficult question may lose points on easier ones later. A common strategy is to answer easy questions first, mark difficult ones, and return to them at the end. This approach maximizes the number of questions attempted within the time limit.\n\nQuestion:\nThe strategy described suggests returning to difficult questions ____.",
+    "options": [
+      "immediately after reading the passage",
+      "only at the beginning of the exam",
+      "at the end of the exam",
+      "never"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "Return at the end.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 281,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 10:\nVocabulary grows faster when learners meet words repeatedly in different contexts. Simply memorizing a list may help for a short time, but the words are often forgotten. Reading articles, listening to short clips, and using new words in sentences make learning stronger. Repetition combined with use is the key to long-term retention.\n\nQuestion:\nThe passage suggests vocabulary grows faster when words are ____.",
+    "options": [
+      "learned once and never reviewed",
+      "met repeatedly in different contexts",
+      "memorized without use",
+      "avoided in reading"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Repeated exposure in context is emphasized.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 282,
+    "section": "Reading",
+    "difficulty": 3,
+    "prompt": "Passage 10:\nVocabulary grows faster when learners meet words repeatedly in different contexts. Simply memorizing a list may help for a short time, but the words are often forgotten. Reading articles, listening to short clips, and using new words in sentences make learning stronger. Repetition combined with use is the key to long-term retention.\n\nQuestion:\nAccording to the passage, memorizing a list may help ____.",
+    "options": [
+      "for a short time",
+      "forever",
+      "only advanced students",
+      "without repetition"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It says memorizing may help briefly but words are forgotten.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 283,
+    "section": "Reading",
+    "difficulty": 4,
+    "prompt": "Passage 10:\nVocabulary grows faster when learners meet words repeatedly in different contexts. Simply memorizing a list may help for a short time, but the words are often forgotten. Reading articles, listening to short clips, and using new words in sentences make learning stronger. Repetition combined with use is the key to long-term retention.\n\nQuestion:\nThe key to long-term retention is ____.",
+    "options": [
+      "speed without practice",
+      "repetition combined with use",
+      "avoiding articles",
+      "using only lists"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It concludes repetition + use is key.",
+    "skillTag": "reading"
+  },
+  {
+    "id": 284,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 1:\nMan: Did you finish the reading section on time?\nWoman: Not really. I spent too long on the first passage, so I had to guess the last two questions.\n\nQuestion:\nWhat was the woman's main problem?",
+    "options": [
+      "She did not read the first passage.",
+      "She ran out of time because she spent too long at the beginning.",
+      "She forgot to answer any questions.",
+      "She disliked guessing."
+    ],
+    "correctIndex": 1,
+    "explanationShort": "She spent too long on the first passage and guessed at the end.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 285,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 1:\nMan: Did you finish the reading section on time?\nWoman: Not really. I spent too long on the first passage, so I had to guess the last two questions.\n\nQuestion:\nWhat can be inferred about her strategy?",
+    "options": [
+      "It was effective.",
+      "She should manage time better and move on from difficult questions.",
+      "She should never read passages.",
+      "She should start with the hardest questions."
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Time management would help; don't get stuck early.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 286,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 2:\nTeacher: Tomorrow we'll review conditional sentences.\nStudent: Great! I always mix up the second and third conditionals.\nTeacher: We'll practice both with examples from recent STEP-style models.\n\nQuestion:\nWhat will the class review tomorrow?",
+    "options": [
+      "Vocabulary lists",
+      "Conditional sentences",
+      "Listening recordings",
+      "Writing essays"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "They will review conditional sentences.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 287,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 2:\nTeacher: Tomorrow we'll review conditional sentences.\nStudent: Great! I always mix up the second and third conditionals.\nTeacher: We'll practice both with examples from recent STEP-style models.\n\nQuestion:\nWhat does the student imply?",
+    "options": [
+      "He is confident about conditionals.",
+      "He finds conditionals confusing.",
+      "He dislikes recent models.",
+      "He has never studied grammar."
+    ],
+    "correctIndex": 1,
+    "explanationShort": "He mixes up second and third conditionals.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 288,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 3:\nAnnouncer: The next bus to the city center will arrive in ten minutes. Due to road maintenance, it will stop at Gate B instead of Gate A.\n\nQuestion:\nWhen will the bus arrive?",
+    "options": [
+      "In five minutes",
+      "In ten minutes",
+      "In twenty minutes",
+      "In one hour"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It will arrive in ten minutes.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 289,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 3:\nAnnouncer: The next bus to the city center will arrive in ten minutes. Due to road maintenance, it will stop at Gate B instead of Gate A.\n\nQuestion:\nWhere should passengers wait?",
+    "options": [
+      "Gate A",
+      "Gate C",
+      "Gate B",
+      "The city center"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "It will stop at Gate B.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 290,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 4:\nMan: I keep forgetting new vocabulary.\nWoman: Try using the words in your own sentences. Also, review them after one day and again after one week.\nMan: So repetition with use?\n\nQuestion:\nWhat does the woman recommend?",
+    "options": [
+      "Memorizing without review",
+      "Using words in sentences and reviewing them later",
+      "Learning only difficult words",
+      "Avoiding repetition"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "She suggests use + spaced review.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 291,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 4:\nMan: I keep forgetting new vocabulary.\nWoman: Try using the words in your own sentences. Also, review them after one day and again after one week.\nMan: So repetition with use?\n\nQuestion:\nWhat does the man understand at the end?",
+    "options": [
+      "He should stop learning vocabulary.",
+      "Repetition with use is important.",
+      "Reviewing is unnecessary.",
+      "Only one review is enough."
+    ],
+    "correctIndex": 1,
+    "explanationShort": "He summarizes as repetition with use.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 292,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 5:\nWoman: I want to join the intensive course, but I'm not sure if it's right for me.\nMan: Take the level test first. The results will show your weak points and the best plan for your exam date.\n\nQuestion:\nWhat does the man advise the woman to do?",
+    "options": [
+      "Join immediately without testing",
+      "Take the level test first",
+      "Wait until after the exam",
+      "Only study grammar"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "He advises taking the level test.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 293,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 5:\nWoman: I want to join the intensive course, but I'm not sure if it's right for me.\nMan: Take the level test first. The results will show your weak points and the best plan for your exam date.\n\nQuestion:\nWhy should she take the level test?",
+    "options": [
+      "To cancel the course",
+      "To identify weak points and get a plan",
+      "To change her exam date",
+      "To avoid studying"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It shows weaknesses and a suitable plan.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 294,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 6:\nStudent: Is the discount available for everyone?\nSupport: The special price is active for seven days after you complete the level test on this device.\nStudent: Understood.\n\nQuestion:\nHow long is the special price active?",
+    "options": [
+      "Seven days",
+      "Seven hours",
+      "One day",
+      "One month"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "It is active for seven days.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 295,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 6:\nStudent: Is the discount available for everyone?\nSupport: The special price is active for seven days after you complete the level test on this device.\nStudent: Understood.\n\nQuestion:\nWhen does the discount start?",
+    "options": [
+      "Before the level test",
+      "After completing the level test",
+      "After buying a book",
+      "After the exam"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It starts after completing the level test.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 296,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 7:\nMan: I think the listening section is my weakness.\nWoman: Then do short daily drills. Focus on the main idea first, then details. Don't try to catch every single word.\n\nQuestion:\nWhat is the woman's advice for listening practice?",
+    "options": [
+      "Catch every word",
+      "Do short daily drills and focus on main idea",
+      "Skip listening completely",
+      "Only read transcripts"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "She recommends daily drills and focusing on the main idea.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 297,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 7:\nMan: I think the listening section is my weakness.\nWoman: Then do short daily drills. Focus on the main idea first, then details. Don't try to catch every single word.\n\nQuestion:\nWhat does she suggest the man should NOT do?",
+    "options": [
+      "Practice daily",
+      "Focus on main idea",
+      "Try to catch every single word",
+      "Pay attention to details later"
+    ],
+    "correctIndex": 2,
+    "explanationShort": "She says not to catch every word.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 298,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 8:\nMan: I transferred the fee, but I forgot to write my name in the purpose.\nSupport: No problem. Send the receipt in Telegram with your full name and we'll match it.\n\nQuestion:\nWhat did the man forget to do?",
+    "options": [
+      "Transfer the fee",
+      "Write his name in the purpose",
+      "Send a message",
+      "Attach the receipt"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "He forgot to write his name in the purpose.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 299,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 8:\nMan: I transferred the fee, but I forgot to write my name in the purpose.\nSupport: No problem. Send the receipt in Telegram with your full name and we'll match it.\n\nQuestion:\nWhat should he do now?",
+    "options": [
+      "Transfer again",
+      "Send the receipt with his full name",
+      "Ignore it",
+      "Cancel the subscription"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Send receipt + full name.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 300,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 9:\nWoman: I only have three days before my STEP exam.\nMan: Then follow the 3-day rescue plan: basics first, then timed models, and review your mistakes at the end of each day.\n\nQuestion:\nHow much time does the woman have before the exam?",
+    "options": [
+      "One day",
+      "Three days",
+      "Seven days",
+      "One month"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "She has three days.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 301,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 9:\nWoman: I only have three days before my STEP exam.\nMan: Then follow the 3-day rescue plan: basics first, then timed models, and review your mistakes at the end of each day.\n\nQuestion:\nWhat does the man recommend at the end of each day?",
+    "options": [
+      "Skipping mistakes",
+      "Reviewing mistakes",
+      "Studying only vocabulary",
+      "Avoiding timed practice"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Review mistakes each day.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 302,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 10:\nTeacher: Many students lose points because they rush.\nStudent: Should I slow down?\nTeacher: Be careful, but don't overthink. If a question takes too long, mark it and return later.\n\nQuestion:\nWhat causes many students to lose points?",
+    "options": [
+      "Reading slowly",
+      "Rushing",
+      "Marking questions",
+      "Returning later"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Rushing is mentioned.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 303,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 10:\nTeacher: Many students lose points because they rush.\nStudent: Should I slow down?\nTeacher: Be careful, but don't overthink. If a question takes too long, mark it and return later.\n\nQuestion:\nWhat strategy does the teacher recommend?",
+    "options": [
+      "Spend all time on one question",
+      "Mark difficult questions and return later",
+      "Never return to questions",
+      "Ignore timing"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Mark and return later.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 304,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 11:\nMan: My grammar score improved after I wrote my mistakes in one notebook.\nWoman: Exactly. Reviewing the same mistakes is one of the fastest ways to improve.\n\nQuestion:\nWhat helped the man improve his grammar score?",
+    "options": [
+      "Watching movies",
+      "Writing mistakes in one notebook",
+      "Skipping practice",
+      "Studying once a week"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "He wrote mistakes in one notebook.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 305,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 11:\nMan: My grammar score improved after I wrote my mistakes in one notebook.\nWoman: Exactly. Reviewing the same mistakes is one of the fastest ways to improve.\n\nQuestion:\nWhat does the woman agree with?",
+    "options": [
+      "Reviewing mistakes is effective",
+      "Mistakes should be ignored",
+      "Grammar cannot improve",
+      "Practice is unnecessary"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "She says reviewing mistakes is fast improvement.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 306,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 12:\nAnnouncer: Please remember to bring your ID to the test center. Late arrivals may not be allowed to enter once the session starts.\n\nQuestion:\nWhat should test takers bring?",
+    "options": [
+      "A notebook",
+      "An ID",
+      "A dictionary",
+      "A laptop"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Bring your ID.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 307,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 12:\nAnnouncer: Please remember to bring your ID to the test center. Late arrivals may not be allowed to enter once the session starts.\n\nQuestion:\nWhat may happen to late arrivals?",
+    "options": [
+      "They will get extra time",
+      "They may not be allowed to enter",
+      "They can enter anytime",
+      "They will take the test online"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Late arrivals may not be allowed.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 308,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 13:\nStudent: The reading passages feel long.\nCoach: Use skimming to get the main idea, then scanning to find specific details for the questions.\n\nQuestion:\nWhat technique does the coach recommend first?",
+    "options": [
+      "Scanning",
+      "Skimming",
+      "Memorizing",
+      "Guessing"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "First: skimming for main idea.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 309,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 13:\nStudent: The reading passages feel long.\nCoach: Use skimming to get the main idea, then scanning to find specific details for the questions.\n\nQuestion:\nWhat is scanning used for?",
+    "options": [
+      "Getting the main idea",
+      "Finding specific details",
+      "Writing summaries",
+      "Avoiding questions"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Scanning finds specific details.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 310,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 14:\nWoman: I saw a message offering the course with a cheaper price from an unknown account.\nMan: Don't trust it. Use only the official bank details and the official Telegram username to confirm payment.\n\nQuestion:\nWhat is the woman's concern?",
+    "options": [
+      "She cannot find the website",
+      "She saw a suspicious offer from an unknown account",
+      "She lost her ID",
+      "She forgot her exam date"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "She saw a suspicious message.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 311,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 14:\nWoman: I saw a message offering the course with a cheaper price from an unknown account.\nMan: Don't trust it. Use only the official bank details and the official Telegram username to confirm payment.\n\nQuestion:\nWhat does the man advise?",
+    "options": [
+      "Send money to any account",
+      "Use only official details and official Telegram username",
+      "Ignore payment confirmation",
+      "Share course content"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Use only official details.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 312,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 15:\nStudent: After I completed the level test, I got a detailed plan.\nFriend: Did it include reading and listening tasks?\nStudent: Yes, and it even told me which updated models to focus on.\n\nQuestion:\nWhat did the student receive after the level test?",
+    "options": [
+      "A certificate",
+      "A detailed plan",
+      "A refund",
+      "A textbook"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "He got a detailed plan.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 313,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 15:\nStudent: After I completed the level test, I got a detailed plan.\nFriend: Did it include reading and listening tasks?\nStudent: Yes, and it even told me which updated models to focus on.\n\nQuestion:\nWhat else did the plan include?",
+    "options": [
+      "Only grammar rules",
+      "Which updated models to focus on",
+      "No tasks",
+      "Only speaking practice"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "It included focus on updated models.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 314,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 16:\nMan: I always choose the first option.\nCoach: That's risky. In STEP-style questions, correct answers are distributed. Read carefully and eliminate wrong options.\n\nQuestion:\nWhat habit does the man have?",
+    "options": [
+      "He skips questions",
+      "He always chooses the first option",
+      "He reads carefully",
+      "He eliminates options"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "He chooses the first option.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 315,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 16:\nMan: I always choose the first option.\nCoach: That's risky. In STEP-style questions, correct answers are distributed. Read carefully and eliminate wrong options.\n\nQuestion:\nWhat strategy does the coach recommend?",
+    "options": [
+      "Guess randomly",
+      "Read carefully and eliminate wrong options",
+      "Choose option A always",
+      "Avoid reading"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Read carefully and eliminate.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 316,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 17:\nWoman: How can I improve quickly?\nMan: Focus on your weakest section first, but keep a short daily practice for the other sections to stay balanced.\n\nQuestion:\nWhat does the man suggest to improve quickly?",
+    "options": [
+      "Study only one section forever",
+      "Focus on the weakest section but keep daily practice for others",
+      "Stop practicing other sections",
+      "Avoid balance"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Work on weaknesses but maintain balance.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 317,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 17:\nWoman: How can I improve quickly?\nMan: Focus on your weakest section first, but keep a short daily practice for the other sections to stay balanced.\n\nQuestion:\nWhy should she practice other sections daily?",
+    "options": [
+      "To waste time",
+      "To stay balanced",
+      "To ignore weaknesses",
+      "To avoid learning grammar"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "To stay balanced.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 318,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 18:\nSupport: If you face a technical issue, please describe what happened and the device you used.\nUser: Okay, I'll include my phone model and browser.\n\nQuestion:\nWhat information does support ask for?",
+    "options": [
+      "Only the user's name",
+      "A description of the issue and the device used",
+      "The user's exam score",
+      "A new password"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Describe issue and device.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 319,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 18:\nSupport: If you face a technical issue, please describe what happened and the device you used.\nUser: Okay, I'll include my phone model and browser.\n\nQuestion:\nWhat will the user include?",
+    "options": [
+      "His bank account",
+      "Phone model and browser",
+      "A secret code",
+      "Only a screenshot"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Phone model and browser.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 320,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 19:\nTeacher: Model 50 and 51 practice is useful, but don't rely only on memorization.\nStudent: So I should learn the pattern and then apply it?\n\nQuestion:\nWhat does the teacher warn against?",
+    "options": [
+      "Practicing updated models",
+      "Relying only on memorization",
+      "Learning patterns",
+      "Applying strategies"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Don't rely only on memorization.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 321,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 19:\nTeacher: Model 50 and 51 practice is useful, but don't rely only on memorization.\nStudent: So I should learn the pattern and then apply it?\n\nQuestion:\nWhat does the student suggest?",
+    "options": [
+      "Memorizing without understanding",
+      "Learning the pattern and applying it",
+      "Ignoring models",
+      "Studying only writing"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "Learn pattern then apply.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 322,
+    "section": "Listening",
+    "difficulty": 3,
+    "prompt": "Listening Transcript 20:\nMan: I'm nervous about the test.\nWoman: That's normal. Do a short mock test today, review your errors, and sleep early. Confidence comes from preparation.\n\nQuestion:\nWhat does the woman suggest doing today?",
+    "options": [
+      "A short mock test and error review",
+      "Studying all night",
+      "Skipping practice",
+      "Canceling the exam"
+    ],
+    "correctIndex": 0,
+    "explanationShort": "She suggests a short mock test and review.",
+    "skillTag": "listening"
+  },
+  {
+    "id": 323,
+    "section": "Listening",
+    "difficulty": 4,
+    "prompt": "Listening Transcript 20:\nMan: I'm nervous about the test.\nWoman: That's normal. Do a short mock test today, review your errors, and sleep early. Confidence comes from preparation.\n\nQuestion:\nAccording to the woman, confidence comes from ____.",
+    "options": [
+      "luck",
+      "preparation",
+      "avoiding sleep",
+      "guessing"
+    ],
+    "correctIndex": 1,
+    "explanationShort": "She says confidence comes from preparation.",
+    "skillTag": "listening"
+  }
+]
